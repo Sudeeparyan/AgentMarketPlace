@@ -1,0 +1,15 @@
+[
+  {"id": "disc-1", "title": "Best practices for RAG agent development?", "category": "Agent Building", "author_id": "user-7", "content": "I'm building a RAG agent and wondering what chunk sizes and overlap values work best. Anyone have real-world benchmarks?", "reply_count": 5, "created_at": "2026-01-10T10:00:00Z", "replies": [
+    {"id": "reply-1", "author_id": "user-2", "content": "I've found 512 tokens with 50 token overlap works best for technical docs. For code, go smaller — 256 tokens.", "created_at": "2026-01-10T12:00:00Z"},
+    {"id": "reply-2", "author_id": "user-1", "content": "Agree with @priyasharma. Also consider semantic chunking over fixed-size — LlamaIndex has great support for this.", "created_at": "2026-01-10T14:00:00Z"}
+  ]},
+  {"id": "disc-2", "title": "GPT-4o vs Claude 3.5 Sonnet for code generation", "category": "Model Comparison", "author_id": "user-3", "content": "Running benchmarks on both for code gen tasks. Claude seems better at following complex instructions but GPT-4o is faster. Thoughts?", "reply_count": 8, "created_at": "2026-01-15T09:00:00Z", "replies": [
+    {"id": "reply-3", "author_id": "user-1", "content": "For pure code gen, I'd go GPT-4o. For code review and analysis, Claude is superior. It catches subtle issues.", "created_at": "2026-01-15T11:00:00Z"},
+    {"id": "reply-4", "author_id": "user-4", "content": "Don't sleep on DeepSeek V3 for code. It's nearly as good as GPT-4o at a fraction of the cost.", "created_at": "2026-01-15T13:00:00Z"}
+  ]},
+  {"id": "disc-3", "title": "Show & Tell: My first agent hit 100 sales!", "category": "Show & Tell", "author_id": "user-10", "content": "SQL Wizard just crossed 100 sales! Built it with DeepSeek V3 and it cost me almost nothing to run. Happy to share my architecture.", "reply_count": 12, "created_at": "2026-02-01T10:00:00Z", "replies": [
+    {"id": "reply-5", "author_id": "user-7", "content": "Congrats! Would love to hear about your prompt engineering approach.", "created_at": "2026-02-01T12:00:00Z"}
+  ]},
+  {"id": "disc-4", "title": "DeepSeek R1 reasoning model — worth using for agents?", "category": "Model Comparison", "author_id": "user-4", "content": "Has anyone integrated DeepSeek R1 into their agents? The reasoning capability seems impressive but I'm worried about latency.", "reply_count": 4, "created_at": "2026-02-10T14:00:00Z", "replies": []},
+  {"id": "disc-5", "title": "Feature Request: Webhook notifications for agent runs", "category": "Feature Requests", "author_id": "user-8", "content": "Would be great if we could set up webhooks to get notified when someone runs our agents. Anyone else want this?", "reply_count": 6, "created_at": "2026-02-15T10:00:00Z", "replies": []}
+]

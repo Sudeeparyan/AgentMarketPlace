@@ -1,0 +1,156 @@
+[
+  {
+    "id": "model-1",
+    "provider": "OpenAI",
+    "name": "GPT-4o",
+    "slug": "gpt-4o",
+    "badge_color": "#10b981",
+    "capabilities": ["Text Generation", "Code", "Vision", "Function Calling"],
+    "context_window": 128000,
+    "pricing_tier": "premium",
+    "description": "OpenAI's most capable multimodal model. Fast, accurate, and versatile."
+  },
+  {
+    "id": "model-2",
+    "provider": "OpenAI",
+    "name": "GPT-4o-mini",
+    "slug": "gpt-4o-mini",
+    "badge_color": "#10b981",
+    "capabilities": ["Text Generation", "Code", "Function Calling"],
+    "context_window": 128000,
+    "pricing_tier": "standard",
+    "description": "Affordable and fast. Great for most tasks."
+  },
+  {
+    "id": "model-3",
+    "provider": "OpenAI",
+    "name": "o1",
+    "slug": "o1",
+    "badge_color": "#10b981",
+    "capabilities": ["Reasoning", "Code", "Math", "Science"],
+    "context_window": 200000,
+    "pricing_tier": "premium",
+    "description": "Advanced reasoning model for complex problem-solving."
+  },
+  {
+    "id": "model-4",
+    "provider": "Anthropic",
+    "name": "Claude 4 Opus",
+    "slug": "claude-4-opus",
+    "badge_color": "#f59e0b",
+    "capabilities": ["Text Generation", "Code", "Analysis", "Vision"],
+    "context_window": 200000,
+    "pricing_tier": "premium",
+    "description": "Anthropic's most intelligent model. Excels at complex analysis."
+  },
+  {
+    "id": "model-5",
+    "provider": "Anthropic",
+    "name": "Claude 3.5 Sonnet",
+    "slug": "claude-35-sonnet",
+    "badge_color": "#f59e0b",
+    "capabilities": ["Text Generation", "Code", "Analysis"],
+    "context_window": 200000,
+    "pricing_tier": "standard",
+    "description": "Best balance of speed, intelligence, and cost."
+  },
+  {
+    "id": "model-6",
+    "provider": "Google",
+    "name": "Gemini 2.0 Flash",
+    "slug": "gemini-20-flash",
+    "badge_color": "#3b82f6",
+    "capabilities": ["Text Generation", "Code", "Vision", "Audio"],
+    "context_window": 1000000,
+    "pricing_tier": "standard",
+    "description": "Google's fast multimodal model with massive context."
+  },
+  {
+    "id": "model-7",
+    "provider": "Google",
+    "name": "Gemini 2.0 Pro",
+    "slug": "gemini-20-pro",
+    "badge_color": "#3b82f6",
+    "capabilities": ["Text Generation", "Code", "Reasoning", "Vision"],
+    "context_window": 2000000,
+    "pricing_tier": "premium",
+    "description": "Google's most capable reasoning model."
+  },
+  {
+    "id": "model-8",
+    "provider": "DeepSeek",
+    "name": "DeepSeek V3",
+    "slug": "deepseek-v3",
+    "badge_color": "#8b5cf6",
+    "capabilities": ["Text Generation", "Code", "Math", "Reasoning"],
+    "context_window": 128000,
+    "pricing_tier": "budget",
+    "description": "Powerful open-weight model. Excellent code and math performance."
+  },
+  {
+    "id": "model-9",
+    "provider": "DeepSeek",
+    "name": "DeepSeek R1",
+    "slug": "deepseek-r1",
+    "badge_color": "#8b5cf6",
+    "capabilities": ["Reasoning", "Math", "Code", "Science"],
+    "context_window": 128000,
+    "pricing_tier": "budget",
+    "description": "Specialized reasoning model rivaling o1."
+  },
+  {
+    "id": "model-10",
+    "provider": "Alibaba",
+    "name": "Qwen 2.5",
+    "slug": "qwen-25",
+    "badge_color": "#ef4444",
+    "capabilities": ["Text Generation", "Code", "Math", "Multilingual"],
+    "context_window": 131072,
+    "pricing_tier": "budget",
+    "description": "Strong multilingual model with excellent coding abilities."
+  },
+  {
+    "id": "model-11",
+    "provider": "Meta",
+    "name": "Llama 3.3 70B",
+    "slug": "llama-33-70b",
+    "badge_color": "#6366f1",
+    "capabilities": ["Text Generation", "Code", "Reasoning"],
+    "context_window": 128000,
+    "pricing_tier": "budget",
+    "description": "Meta's open-source powerhouse. Great for self-hosting."
+  },
+  {
+    "id": "model-12",
+    "provider": "Mistral",
+    "name": "Mistral Large",
+    "slug": "mistral-large",
+    "badge_color": "#ec4899",
+    "capabilities": ["Text Generation", "Code", "Function Calling", "Multilingual"],
+    "context_window": 128000,
+    "pricing_tier": "standard",
+    "description": "Mistral's flagship model. Strong code and multilingual."
+  },
+  {
+    "id": "model-13",
+    "provider": "Cohere",
+    "name": "Command R+",
+    "slug": "command-r-plus",
+    "badge_color": "#14b8a6",
+    "capabilities": ["Text Generation", "RAG", "Search", "Multilingual"],
+    "context_window": 128000,
+    "pricing_tier": "standard",
+    "description": "Built for RAG and enterprise search workflows."
+  },
+  {
+    "id": "model-14",
+    "provider": "Custom",
+    "name": "Self-Hosted / Fine-tuned",
+    "slug": "custom",
+    "badge_color": "#6b7280",
+    "capabilities": ["Varies"],
+    "context_window": 0,
+    "pricing_tier": "varies",
+    "description": "Any self-hosted or fine-tuned model."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cat-1",
+    "name": "Code Assistants",
+    "slug": "code-assistants",
+    "icon": "🤖",
+    "description": "Code review, bug fixing, refactoring, test generation",
+    "agent_count": 4
+  },
+  {
+    "id": "cat-2",
+    "name": "Data & Analysis",
+    "slug": "data-analysis",
+    "icon": "📊",
+    "description": "CSV/JSON analyzer, SQL generator, data pipeline agents",
+    "agent_count": 3
+  },
+  {
+    "id": "cat-3",
+    "name": "Content Generation",
+    "slug": "content-generation",
+    "icon": "📝",
+    "description": "Technical writing, documentation, README generator",
+    "agent_count": 2
+  },
+  {
+    "id": "cat-4",
+    "name": "RAG & Search",
+    "slug": "rag-search",
+    "icon": "🔍",
+    "description": "Document Q&A, knowledge base, semantic search agents",
+    "agent_count": 3
+  },
+  {
+    "id": "cat-5",
+    "name": "API & Integration",
+    "slug": "api-integration",
+    "icon": "🔗",
+    "description": "API connector, webhook builder, MCP tools",
+    "agent_count": 2
+  },
+  {
+    "id": "cat-6",
+    "name": "Security & Compliance",
+    "slug": "security-compliance",
+    "icon": "🛡️",
+    "description": "Vulnerability scanner, code auditor, SAST agents",
+    "agent_count": 2
+  },
+  {
+    "id": "cat-7",
+    "name": "DevOps & Infra",
+    "slug": "devops-infra",
+    "icon": "⚙️",
+    "description": "CI/CD helper, Dockerfile generator, K8s config agent",
+    "agent_count": 1
+  },
+  {
+    "id": "cat-8",
+    "name": "Research & Reasoning",
+    "slug": "research-reasoning",
+    "icon": "🧠",
+    "description": "Paper summarizer, math solver, multi-step reasoning",
+    "agent_count": 1
+  },
+  {
+    "id": "cat-9",
+    "name": "Multimodal",
+    "slug": "multimodal",
+    "icon": "🎨",
+    "description": "Image analysis, vision agents, audio transcription",
+    "agent_count": 1
+  },
+  {
+    "id": "cat-10",
+    "name": "Workflow & Orchestration",
+    "slug": "workflow-orchestration",
+    "icon": "🔄",
+    "description": "Multi-agent pipelines, A2A coordinators, agentic workflows",
+    "agent_count": 1
+  }
+]

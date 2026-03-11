@@ -1,0 +1,43 @@
+[
+  {
+    "id": "challenge-1",
+    "title": "Build the Best RAG Agent",
+    "description": "Create a RAG agent that can handle complex multi-document Q&A with citations. Must support at least 3 document formats.",
+    "theme": "RAG & Search",
+    "required_model": null,
+    "prize": "$500 in credits + Featured badge",
+    "deadline": "2026-04-01T23:59:59Z",
+    "status": "active",
+    "submissions_count": 12,
+    "rules": "1. Agent must be deployed on AgentVerse\n2. Must support PDF, DOCX, and TXT\n3. Must include citation tracking\n4. Judged on accuracy, speed, and UX",
+    "created_at": "2026-02-28T10:00:00Z"
+  },
+  {
+    "id": "challenge-2",
+    "title": "Best Code Reviewer Under $5/mo",
+    "description": "Build an affordable code review agent. Focus on providing value at the lowest possible cost.",
+    "theme": "Code Assistants",
+    "required_model": null,
+    "prize": "$300 in credits + Community Helper badge",
+    "deadline": "2026-05-01T23:59:59Z",
+    "status": "upcoming",
+    "submissions_count": 0,
+    "rules": "1. Monthly price must be under $5\n2. Must support at least Python and JavaScript\n3. Judged on review quality and affordability",
+    "created_at": "2026-03-05T10:00:00Z"
+  },
+  {
+    "id": "challenge-3",
+    "title": "Gemini 2.0 Agent Showdown",
+    "description": "Build the most innovative agent using Google's Gemini 2.0 models. Show off the multimodal capabilities!",
+    "theme": "Multimodal",
+    "required_model": "Google",
+    "prize": "$1000 in credits + Challenge Winner badge",
+    "deadline": "2026-02-15T23:59:59Z",
+    "status": "completed",
+    "submissions_count": 28,
+    "winner_agent_id": "agent-5",
+    "winner_user_id": "user-3",
+    "rules": "1. Must use Gemini 2.0 Flash or Pro\n2. Must leverage multimodal capabilities\n3. Judged on innovation, utility, and execution",
+    "created_at": "2026-01-01T10:00:00Z"
+  }
+]

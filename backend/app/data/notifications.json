@@ -1,0 +1,7 @@
+[
+  {"id": "notif-1", "user_id": "user-1", "type": "sale", "title": "New Sale!", "message": "Someone purchased CodeReview Pro", "is_read": false, "created_at": "2026-03-10T08:00:00Z"},
+  {"id": "notif-2", "user_id": "user-1", "type": "review", "title": "New Review", "message": "Your agent CodeReview Pro received a 5-star review", "is_read": false, "created_at": "2026-03-09T15:00:00Z"},
+  {"id": "notif-3", "user_id": "user-7", "type": "system", "title": "Welcome to AgentVerse!", "message": "Start exploring AI agents or deploy your own", "is_read": true, "created_at": "2026-03-01T12:00:00Z"},
+  {"id": "notif-4", "user_id": "user-2", "type": "sale", "title": "New Sale!", "message": "Someone purchased RAG Master", "is_read": false, "created_at": "2026-03-10T07:30:00Z"},
+  {"id": "notif-5", "user_id": "user-1", "type": "challenge", "title": "New Challenge!", "message": "Build the Best RAG Agent challenge is now live", "is_read": true, "created_at": "2026-02-28T10:00:00Z"}
+]
